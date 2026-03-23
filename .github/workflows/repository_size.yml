@@ -15,4 +15,4 @@ jobs:
             - name: Get repository size
               run: |
                 echo "The size of the repository is:"
-                du -skh --exclude=".git" .
+                du -skh --exclude=".git"
