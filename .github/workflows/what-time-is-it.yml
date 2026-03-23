@@ -1,0 +1,16 @@
+name: What Time Is It?
+on:
+    push:
+        branches: [main]
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check out repository
+              uses: actions/checkout@v2
+
+            - name: Run the script
+              run: |
+                echo "The current time is:"
+                date
